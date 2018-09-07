@@ -10,61 +10,99 @@ The design opportunity that was chosen was a platform that cataloged a wide rang
 # Plan of Work
 Our project aims to develop a system to preserve the cultural and historical value behind food around the world, which would allow users to learn more about food from the perspective of history and culture. By encouraging users to share their personal experience related to food, the system is dedicated to reinforce users’ understanding of culture through sharing, and promote their awareness of preserving cultural heritage. In order to do this, the progress of project is broken down into weekly phases to specify the work that needs to be done to produce a prototype that helps to realize our idea.
  
-Week
-Goals
-Methods and approaches
-Outcomes
-Week 7
+## Week 7:
+
+### Goals: 
 -          Decide the design space to explore
 -          Narrow down the scope of project and generate a conceptual idea of the system
--          Previous research on the chosen space
--          Semi-structured interview to understand:
-people’s attitude towards the preservation of their culture
- the role of food in different culture
-how people might react to the idea of the system
 
+### Methods and Approaches:
+-         Previous research on the chosen space
+-         Semi-structured interview to understand:
+   -          people’s attitude towards the preservation of their culture
+   -         the role of food in different culture
+   -         How people might react to the idea of the system
+
+
+### Outcomes:
 -          Concept proposal
 -          Sketches for proposed concept
-Week 8
--          Gather more information to identify system requirements
--          Refine the idea of concept and create initial functionality and interaction flow
--          Questionnaire to get quantitative data about people’s needs for features and preference for the medium of the system
--          Semi-structured interview to extract user requirements
--          Testing with user using paper prototype to drive iteration
--          System requirements and conceptual model of the system
--          Paper prototype
--          Testing plan
--          Testing data
-Week 9
--          Iterate the concept and develop an interactive digital prototype which incorporates design of interface
+
+## Week 8:
+
+### Goals:
+-         Gather more information to identify system requirements
+-         Refine the idea of concept and create initial functionality and interaction flow
+
+### Methods and Approaches:
+-         Questionnaire to get quantitative data about people’s needs for features and preference for the medium of the system
+-         Semi-structured interview to extract user requirements
+-         Testing with user using paper prototype to drive iteration
+### Outcomes:
+-         System requirements and conceptual model of the system
+-         Paper prototype
+-         Testing plan
+-         Testing data
+
+## Week 9:
+
+### Goals:
+-         Iterate the concept and develop an interactive digital prototype which incorporates design of interface
+
+### Methods and Approaches:
 -          Analysis of testing data to refine system requirements and review conceptual model
 -          Prototyping using suitable program
+### Outcomes:
 -          Testing data analysis
 -          Refined system requirements and conceptual model
 -          Interactive digital prototype
-Week 10
+
+## Week 10:
+
+### Goals:
 -          Evaluate the proposed system with the interactive prototype
 -          Analyse data gathered from evaluation session
+
+### Methods and Approaches:
 -          Evaluation with the interactive prototype in which users are asked to perform task related to the activities the system is intended to support, in order to identify problems in terms of interface and usability
+
+### Outcomes:
 -          Testing plan
 -          Testing data
 -          Analysis of testing data to point out problems
-Week 11
+
+## Week 11:
+
+### Goals:
 -          Fix problem identified from evaluation
 -          Pick the representative function according to system requirements and conceptual model, and start on building the proof-of-concept prototype by coding
+
+### Methods and Approaches:
 -          Prototyping in the similar or same form of the final product
+
+### Outcomes:
 -          Finalised system requirements and conceptual model
-Week 12
+
+## Week 12:
+
+### Goals:
 -          Complete the proof-of-concept prototype
 -          Prepare material for exhibit
+
+
+### Methods and Approaches:
 -          Final testing for the prototype within the team
--   Proof-of-concept prototype
+
+### Outcomes:
+-          Proof-of-concept prototype
 -          Promotional material including a conference poster
-Week 13
--          Deliver project
- 
- 
- 
+
+## Week 13:
+
+### Outcomes:
+-         Deliver Project
+
+
 This plan above shows only an overview of what should be done for the following weeks and further details of execution needs to be confirmed during the design process according to our actual progress and problems arise. Currently, there is a need to understand the factors that could impact people’s perception of culture, what they would like to share about food and how to help them benefit from sharing with each other. 
 
 
