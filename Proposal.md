@@ -116,7 +116,7 @@ Ali is one of the teams UX Designers and will also be assisting with programming
 ## Zhijun Tang
 
 ## Ethan Marriott
-
+Ethan is the teams lead programmer and will also assist in the prototyping and interviews. Having an extensive background in coding and software development Ethan is confident in his skills, though he does lack skills in regards to conducting interviews and gathering requirements from them hence is why he volunteered to help with this area as well. By the end of the project, Ethan wants to have gained some skills in UX design to make himself more beneficial in other areas of the software development life cycle instead of being only useful in coding.  
 
 
 # SCORE Analysis
