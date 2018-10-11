@@ -14,9 +14,9 @@
 
 7. What are your thoughts on a product that allows users to submit a request for a traditional recipe showing the food’s origins, while additionally showing its variations and adaptations made by other countries.
 
-8. What do you think if this product allows you to share recipes as a family? This means the recipe shared by users will become part of their own family recipes and be seen by other users as a family’s recipe. Users’ family recipes will be documented and users can visit them through a timeline or something that shows the history.*
+8. What do you think if this product allows you to share recipes as a family? This means the recipe shared by users will become part of their own family recipes and be seen by other users as a family’s recipe. Users’ family recipes will be documented and users can visit them through a timeline or something that shows the history.**
 
-* This question was added after initial interviews were made.
+** This question was added after initial interviews were made.
 
 # Interview Results
 ## Interview 1
