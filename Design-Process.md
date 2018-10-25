@@ -33,7 +33,7 @@ Our plan for Food for Thought was an app that could allow users to post recipes 
 
 We decided to go with a 'globe' style approach (similar to Google Earth) upon which each country would hold each of its' respective recipes. This would be accompanied with a filtering system (which would allow users to filter by dietary requirements and country) and also a search bar. Additionally there would be a menu which provided users with a number of options (access to their account, settings, etc.). On each individual recipe page, users could see either information regarding the recipe or the variations posted by other users. These concepts were formalised into the first prototype: 
 
-![](https://i.imgur.com/WE54mXd.png) (Marvel)
+![](https://i.imgur.com/WE54mXd.png) 
 
 User testing was conducted - and the reception to the first prototype was mixed; while the concept was praised, the execution was questioned. The overall prototype had a number of issues - but the most dominant one was the fact that a globe-style approach would be very difficult to circumnavigate, especially if the number of recipes were large in a smaller country. 
 
