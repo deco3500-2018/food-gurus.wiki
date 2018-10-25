@@ -5,7 +5,7 @@ The biggest issue people were stating was the substantial lack of filtering opti
 ## Map Position ##
 During development we thought of having the app display the recipes on a globe but decided that it would be too cluttered and not easily accessible thus we scrapped the idea, during the showcase people took notice of this and wanted to see perhaps a map of the recipes page that shows its location of origin. 
 
-## Is traditional the Original ## 
+## Is Traditional the Original ## 
 In the showcase someone mentioned to us that a food traditional recipe for the culture isn't the original and how we would handle situations such as this. We decided that in circumstances such as these both recipes could be displayed as traditional.
 
 ## Social Aspect ##
