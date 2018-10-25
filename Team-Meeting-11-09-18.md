@@ -1,4 +1,5 @@
-## Meeting 9-10am - Tuesday 11/09/19
+# Meeting 9-10am - Tuesday 11/09/19
+## Prototype Page Ideation
 
 ### 9:00
 - Everyone showing up
@@ -10,7 +11,7 @@ Discussing plan for today
 ### 9:15
 - Started working on initial screen
 - Discussed how we were going to display the area / globe
-- We found an open-source globe online that we can use for a  mobile application
+- We found an open-source globe online that we can use for a mobile application
 - We decided what aspects should be on this initial page
   - Main-menu
   - User account
