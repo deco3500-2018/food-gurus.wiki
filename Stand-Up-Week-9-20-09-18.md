@@ -1,5 +1,5 @@
 # Stand-Up Week 9 20/09/18
-## Project Work and Project Feedback
+## Project Work & Project Feedback
 
 ### Project Work
 - What we are doing currently before the stand up:
