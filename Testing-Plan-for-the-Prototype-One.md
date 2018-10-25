@@ -39,10 +39,11 @@ While the participant is doing the tasks, the tester should time and observe:
 3) What confuses the participant
 Information is recorded with the form below.
 
-![Observation form](https://imgur.com/S5uOgs6)
+![Observation form](https://imgur.com/S5uOgs6.png)
 
 # 6. Questionnaire
 After finishing tasks, the tester asks the participant to fill in the questionnaire.
+
 [Link to the questionnaire](https://docs.google.com/forms/d/e/1FAIpQLSchd4qJvzjSHNK3pYKSbLoJcURuQOhw9D3CRWikiT9Dhnf0AQ/viewform?usp=sf_link)
 # 7. Interview
 The tester asks the participant the following questions:
