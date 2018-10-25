@@ -10,3 +10,11 @@
 3. [Team Meeting - 16/10/18](https://github.com/deco3500-2018/food-gurus/wiki/Team-Meeting-16-10-18)
 4. [Stand-Up Week 9 - 20/09/18](https://github.com/deco3500-2018/food-gurus/wiki/Stand-Up-Week-9-20-09-18)
 5. [Stand-Up Week 11 - 11/10/18](https://github.com/deco3500-2018/food-gurus/wiki/Stand-Up-Week-11-11-10-18)
+
+## Testing with Prototype One
+1. [Testing Plan for Prototype One] (https://github.com/deco3500-2018/food-gurus/wiki/Testing-Plan-for-Prototype-One)
+2. [Results of the First Testing] (https://github.com/deco3500-2018/food-gurus/wiki/Results-of-the-First-Testing)
+
+## Testing with Prototype Two
+1. [Testing Plan for Prototype Two] (https://github.com/deco3500-2018/food-gurus/wiki/Testing-Plan-for-Prototype-Two)
+2. [Results of the Second Testing] (https://github.com/deco3500-2018/food-gurus/wiki/Results-of-the-Second-Testing)
