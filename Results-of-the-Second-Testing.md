@@ -5,7 +5,7 @@ The overall results are not positive. It seems confusion has been caused in navi
 
 ![1](https://imgur.com/IHfUMGM.png)
 
-![2](https://imgur.com/Ro1fnl1.png))
+![2](https://imgur.com/Ro1fnl1.png)
 
 ![3](https://imgur.com/RbCuiyX.png)
 
