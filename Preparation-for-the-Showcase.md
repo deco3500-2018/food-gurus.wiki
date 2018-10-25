@@ -7,5 +7,22 @@ Flyers were used to briefly deliver our idea in a way that helps people quickly 
 ![Flyer (front)](https://imgur.com/DruBzzl.png)
 ![Flyer (back)](https://imgur.com/ri530I6.png)
 
+# Pitch
+Since the poster provides a good summary for our project, the pitch is extracted from the content on the poster and is decided to be concise while being able to cover the following aspects.
+*Purpose
+To preserve the traditional recipes of the world while also being to able to explain the cultural significance behind them.
+*Target audience
+An enormous amount of people; aiming at is anyone who is interested in learning about the varying cultures of food.
+*How the system works
+Three main ways of using as shown in the poster.
+*What the prototype is going to show
+A horizontal prototype which mimics the mobile application and aims to show the basic interactions of viewing recipes, submitting a request for a new traditional recipe page, and navigation within the system.
+
+# Questions for users at the showcase
+1. What is your impression on our product?
+2. Do you think our prototype achieves our goal? Why and why not?
+3. How do you think about the current features we have?
+4. Any suggestion for improvement?
+
 # Our Table at the Showcase
 ![At the showcase](https://imgur.com/YcPWISi.jpg)
