@@ -23,9 +23,9 @@ From this, we decided that an app that could preserve these traditional foods (e
 
 After the initial interviews, we started drawing up what this potential app could look like:
 
-![](https://lh5.googleusercontent.com/NYqahq77DLg9lmTnPKvXijXxrJihutm_3ufXNaFAo08yCpWvlhwLE7t3J7HluBEs3iIOuqtzgstMeSe3QvCN=w681-h616-rw)
+![](https://i.imgur.com/3l3FMgz.jpg)
 
-![](https://lh6.googleusercontent.com/JVvYSBjPy_vD_zwWS0t-RkQ-d5dMtiqk_CMQ6q6LbfKIkWOrO_wB3YNo46EoGs6uGjwIVEhgKJIasYKj5utX=w1366-h577-rw)
+![](https://i.imgur.com/AOYHHY5.jpg)
 
 Our plan for Food for Thought was an app that could allow users to post recipes with their origins and original recipe and other users could view them and learn about them and their respective cultures. The primary target audience of Food for Thought was determined to be young adults and older who were interested in either their own culture or other cultures (with a smaller target audience being people interested in foreign cuisine). Additionally, we looked at similar apps which would be used by this target audience to see what potential features we could implement within Food for Thought. 
 
