@@ -1,4 +1,4 @@
-# Week 12 meeting 16/10/18
+# Week 12 Meeting 16/10/18
 ## Prototype changes for High-Fidelity
 
 #### We are looking over testing results, and have noted down possibles changes to areas of concern in an excel document: https://docs.google.com/spreadsheets/d/1hxSzCGnDY1syvmgpkEZvG7xvEkTp3w_0PLUnLuw7t1M/edit#gid=0 
