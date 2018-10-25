@@ -1,6 +1,6 @@
 The overall results are not positive. It seems confusion has been caused in navigation and the completion of tasks, which could influence users' perception of the application.
 
-![1](https://imgur.com/f6RxAjS.png
+![1](https://imgur.com/f6RxAjS.png)
 
 ![2](https://imgur.com/XvIzQpP.png))
 
@@ -10,6 +10,6 @@ The overall results are not positive. It seems confusion has been caused in navi
 
 ![5](https://imgur.com/WQu2aFR.png)
 
-![6](https://imgur.com/XSaNSHx)
+![6](https://imgur.com/XSaNSHx.png)
 
-![7](https://imgur.com/We2nF5S)
+![7](https://imgur.com/We2nF5S.png)
