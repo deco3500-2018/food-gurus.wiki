@@ -80,7 +80,7 @@ The overall results are not positive. It seems confusion has been caused in navi
 
 # Analysis
 ![Analysis 1](https://imgur.com/36WUjwK.png)
-![Analysis 2](https://imgur.com/a/OVDH0Lg.png)
+![Analysis 2](https://imgur.com/QY8B4kG.png)
 
 # Conclusion
 Users like the idea of family groups and would like to share variations and comment traditional recipes. They do not have difficulty navigating the application as is shown by the tasks. However, it seems the name ”Creation” is confusing and is not normally associated with “non-traditional”. Users are also somewhat misled by the emphasis on traditional and non-traditional recipes, considering the application as one that focuses on sharing recipes. This can be clarified by getting rid of the “Creation” section and focusing on traditional recipes. For story sharing, it seems not all users are willing to do it because it takes time. Instead of forcing them to share stories, it might be better to make story sharing optional. Changes we will make can be summarized as follows:
