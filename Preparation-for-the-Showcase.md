@@ -9,7 +9,7 @@ Flyers were used to briefly deliver our idea in a way that helps people quickly 
 
 # Pitch
 Since the poster provides a good summary for our project, the pitch is extracted from the content on the poster and is decided to be concise while being able to cover the following aspects.
-*Purpose:
+* Purpose:
 To preserve the traditional recipes of the world while also being to able to explain the cultural significance behind them.
 * Target audience:
 An enormous amount of people; aiming at is anyone who is interested in learning about the varying cultures of food.
@@ -18,7 +18,7 @@ Three main ways of using as shown in the poster.
 * What the prototype is going to show:
 A horizontal prototype which mimics the mobile application and aims to show the basic interactions of viewing recipes, submitting a request for a new traditional recipe page, and navigation within the system.
 
-# Questions for users at the showcase
+# Questions for Users at the Showcase
 1. What is your impression on our product?
 2. Do you think our prototype achieves our goal? Why and why not?
 3. How do you think about the current features we have?
