@@ -4,7 +4,7 @@ This poster summarizes our design and the process we went through for generating
 
 # Promotional Material - Flyers
 Flyers were used to briefly deliver our idea in a way that helps people quickly understand our application. Main features are summarized into 4 aspects to make it clear.
-![Flyer (front)](https://imgur.com/a/9tDc9sE.png)
+![Flyer (front)](https://imgur.com/DruBzzl.png)
 ![Flyer (back)](https://imgur.com/a/UvzKBCZ.png)
 
 # Our Table at the Showcase
