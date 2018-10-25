@@ -8,3 +8,4 @@ Received a much more positive response compared to the first prototype. Interact
 
 # Prototype 3 (Showcase)
 
+While the third prototype (displayed at the showcase) was fairly similar to the second, it came with a number of additional features such as being able to submit a recipe and being able to leave a comment. The reception to the app was positive but it came with a number of suggestions for improvement such being able to filter the recipes via time period. Another change suggested was adding an individual map of where the recipe came from to show its origin point (rather than them all being placed on single globe which was the initial idea). It was also pointed out the the social capabilities of such an app were immense, but the app didn't make use of them enough. These suggestion were useful and would be considered for future implementations of Food for Thought if it ever went further. 
