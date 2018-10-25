@@ -27,4 +27,6 @@ After the initial interviews, we started drawing up what this potential app coul
 
 ![](https://lh6.googleusercontent.com/JVvYSBjPy_vD_zwWS0t-RkQ-d5dMtiqk_CMQ6q6LbfKIkWOrO_wB3YNo46EoGs6uGjwIVEhgKJIasYKj5utX=w1366-h577-rw)
 
-Our plan for Food for Thought was an app that could allow users to post recipes with their origins and original recipe and other users could view them and learn about them and their respective cultures. The primary target audience of Food for Thought was determined to be young adults and older who were interested in either their own culture or other cultures (with a smaller target audience being people interested in foreign cuisine). 
+Our plan for Food for Thought was an app that could allow users to post recipes with their origins and original recipe and other users could view them and learn about them and their respective cultures. The primary target audience of Food for Thought was determined to be young adults and older who were interested in either their own culture or other cultures (with a smaller target audience being people interested in foreign cuisine). Additionally, we looked at similar apps which would be used by this target audience to see what potential features we could implement within Food for Thought. 
+
+We decided to go with a 'globe' style approach (similar to Google Earth) upon which each country would hold each of its' respective recipes.
