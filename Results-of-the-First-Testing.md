@@ -62,3 +62,27 @@ Additional:
 6. It attracted me very well - I'm very fond of sharing recipes.
 
 7. My response wouldn't really change, I'd say the application attracts me to publish my recipes very well.
+
+    It’s normal. It looks just like other apps for sharing recipes.
+
+## Interview 4
+1. It’s normal. It looks just like other apps for sharing recipes.
+
+2. I like the variation part. The content is clear and it seems it’s easier to create. I only need to change the original recipe a little bit.
+
+3. I’m confused about the two main categories of Traditional and Homemade. Homemade recipes can also be traditional, isn't it? And I don’t quite understand what these two categories are for.
+
+4. The menu works as other apps. For the filter, I would like to have options like main dishes and appetizer.
+
+5. There are too many texts in origin of recipes. It’s better to replace some text with pictures. Besides, the variation part is good and should be put into somewhere more obvious.
+
+6. It would take so much time to share stories so it doesn’t seem attractive to me. If you do want people to share stories, it’s better to give them more motivation. You can do like points from sharing stories, and regular voting events about the most interesting story.
+
+7. I would like to share the recipe I made, but not necessarily experience or stories. Like I said, I need some motivation.
+
+# Analysis
+![Analysis](https://imgur.com/qMVFtzw.png)
+
+# Conclusion
+Users' reaction to the idea of the application is good. The prototype follows conventional design elements and is understandable. Users can easily interact with the prototype and identify required operations. 
+However, one main problem with this prototype is the organization of content. Some pages use confusing wording that does not make sense to users. In addition, the structure of the prototype is unclear due to the overlap between traditional and homemade recipes.
