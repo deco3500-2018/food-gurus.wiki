@@ -2,6 +2,7 @@
 ## Research
 
 1. [Interviews and Results](https://github.com/deco3500-2018/food-gurus/wiki/Interview-&-Results)
+2. [Additional Background Research](https://github.com/deco3500-2018/food-gurus/wiki/Additional-Background-Research---Literature-Review)
 
 ## Meetings and Stand-Ups
 
