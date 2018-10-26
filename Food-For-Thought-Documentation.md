@@ -76,6 +76,10 @@ The results from interaction with the showcase prototype yielded a number of use
 
 # Work Distribution
 ## Ali Zaidi
+* Worked on the Marvel prototypes
+* Completed several user tests
+* Assisted with high fidelity prototype
+* Assisted with poster content
 
 ## Ethan Marriott
 * Built the high fidelity prototype
