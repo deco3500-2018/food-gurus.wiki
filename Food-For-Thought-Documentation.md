@@ -12,9 +12,20 @@
 (add a link here )
 
 ## How To Use It
-(add instruction here)
+1. Access the prototype from () or Download the project from https://github.com/deco3500-2018/food-gurus.
+2. Open the food for thought folder and launch the template.html
+3. From this page enter the app by clicking the Enter button.
+4. Users are free to explore the recipes that are displayed on the homepage.
+5. Click on the icon left of the search area opens the main menu.
+6. Using the icon to the right of the search area allows users to return to the home page where ever they are on the app.
+7. Users can submit their own recipes via the submit recipe option on the main menu.
+8. On the recipe pages the user can read the story and recipe, add comments and view the variations.
 
-## 
+# Summary
+## Problem Space
+
+## Solution
+
 # Design Process
 ## Initial Research
 Food for Thought has gone through an extensive design process in order to reach the point that it is at now. This process began with the research that needed to be conducted in order to answer the questions we had - why would there be a need to preserve the traditional recipes of various cultures (after all if we weren't able to answer this question, then Food for Thought was essentially pointless). Through our research we came to the conclusion that people didn't necessarily want to preserve food; it was far more apparent that people wished to simply preserve their culture and food played a considerable role in a number of these cultures. To further complement this research, we decided to have interviews with our target audience to see if this was correct. Luckily each team member had a different cultural background, which we used to our advantage to see how different cultures wished to preserve their traditional recipes.
