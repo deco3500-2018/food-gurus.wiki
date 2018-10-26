@@ -26,7 +26,7 @@ This is a horizontal prototype that encompasses features that have evolved throu
 ## Problem Space
 As food is constantly being adapted to be made in newer forms of cooking, preserving tradition is often not a priority and it is not uncommon for the traditional methods of creating incredible meals is lost to time. 
 ## Solution
-![How it works](https://imgur.com/MyL94Vn)
+![How it works](https://imgur.com/MyL94Vn.png)
 The application works as a library for traditional recipes, allowing users to create and edit pages for their traditional food by submitting requests. On the page of traditional recipes, they can interact with each other through comments and by sharing their personal method of making the traditional food as "variation" recipes, which aims to create a sense of community and enhance cultural identity for people eating their traditional food. The application also includes a "family group" feature that enables users to create their family recipes with their family members, where the recipes they share in the variation section are documented with a timeline.
 # Design Process
 ## Initial Research
