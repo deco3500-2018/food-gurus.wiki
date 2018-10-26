@@ -78,6 +78,8 @@ The results from interaction with the showcase prototype yielded a number of use
 ## Ali Zaidi
 
 ## Ethan Marriott
+*built the high fidelity prototype
+*assisted with the digital prototype on marvel
 
 ## Michael Mascadri
 
