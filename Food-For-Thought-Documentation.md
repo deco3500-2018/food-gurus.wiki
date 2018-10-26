@@ -78,10 +78,12 @@ The results from interaction with the showcase prototype yielded a number of use
 ## Ali Zaidi
 
 ## Ethan Marriott
-*built the high fidelity prototype
-*assisted with the digital prototype on marvel
+* Built the high fidelity prototype
+* Assisted with the digital prototype on marvel
 
 ## Michael Mascadri
+* Planned the contextual interviews for initial research
+* 
 
 ## Zhijun Tang
 * Created digital prototypes with Marvel
