@@ -1,0 +1,1 @@
+The major problem space of 'Food for Thought' was preservation of culture. The app centers around the preservation of recipes and the stories behind them - by doing this, these recipes are stored for future generations on a platform thats more accessible to those interested in their cultural heritage. 
