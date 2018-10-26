@@ -25,6 +25,9 @@
 1. [Testing Plan for Prototype Two](https://github.com/deco3500-2018/food-gurus/wiki/Testing-Plan-for-Prototype-Two)
 2. [Results of the Second Testing](https://github.com/deco3500-2018/food-gurus/wiki/Results-of-the-Second-Testing)
 
+## Prototyping Summary
+1. [Summary of Prototype Results](https://github.com/deco3500-2018/food-gurus/wiki/Summary-of-Prototype-Results)
+
 ## Showcase and High Fidelity Prototype
 1. [Preparation for the Showcase](https://github.com/deco3500-2018/food-gurus/wiki/Preparation-for-the-Showcase)
 2. [Colour Scheme](https://github.com/deco3500-2018/food-gurus/wiki/Colour-Scheme)
@@ -34,3 +37,4 @@
 
 ## Documentation
 1. [Food For Thought Documentation](https://github.com/deco3500-2018/food-gurus/wiki/Food-For-Thought-Documentation)
+2. [Summary of Prototype Results](https://github.com/deco3500-2018/food-gurus/wiki/Summary-of-Prototype-Results)
