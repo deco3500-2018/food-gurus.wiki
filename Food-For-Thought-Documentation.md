@@ -83,7 +83,10 @@ The results from interaction with the showcase prototype yielded a number of use
 
 ## Michael Mascadri
 * Planned the contextual interviews for initial research
-* 
+* Generated Possible user scenarios
+* Conducted user tests for all iterations of the project
+* Recorded notes from all team meetings and stand-ups
+* Assisting with content and layout of the showcase poster
 
 ## Zhijun Tang
 * Created digital prototypes with Marvel
