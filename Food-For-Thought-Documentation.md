@@ -69,8 +69,19 @@ The reception to this prototype was much more positive - the results of the user
 
 ## Third Prototype (Showcase)
 
-The third prototype was presented at the showcase - and while being fairly similar to the second prototype in terms of functionality, was built from scratch in order to create a more authentic prototype, rather than one built from a prototyping service. Several key functionalities were included within this prototype, such as the capability to add recipes and to actually write proper comments. The results from interaction with the showcase prototype yielded a number of useful improvements. It was suggested that the filtering system provide a time filter - which would fit as several of these recipes are highly dated and being able to sort via time fits thematically with this prototype. Another suggestion was to try and better encapsulate the social aspect of the application - while the concept of variations was a start, it could be improved significantly. 
+The third prototype was presented at the showcase - and while being fairly similar to the second prototype in terms of functionality, it was intended to be a horizontal prototype and covers more aspects such as the capability to submit recipes which we have not tested before. It was built from scratch in order to create a more authentic prototype, rather than one built from a prototyping service. Several key functionalities were included within this prototype, such as the capability to add recipes and to actually write proper comments. 
 
+## Future Improvement
+The results from interaction with the showcase prototype yielded a number of useful improvements. It was suggested that the filtering system provide a time filter - which would fit as several of these recipes are highly dated and being able to sort via time fits thematically with this prototype. Another suggestion was to try and better encapsulate the social aspect of the application - while the concept of variations was a start, it could be improved significantly. 
 
+# Work Distribution
+## Ali Zaidi
 
+## Ethan Marriott
 
+## Michael Mascadri
+
+## Zhijun Tang
+* Created digital prototypes with Marvel
+* Planned the testing of prototype one and two
+* Responsible for the aesthetics of the project
